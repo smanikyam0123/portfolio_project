@@ -1,0 +1,17 @@
+body {
+    font-family: Arial;
+    background-color: pink;
+        text-align: center;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+h1 {
+    color:orangered;
+}
+
+ul {
+    list-style: none;
+}
